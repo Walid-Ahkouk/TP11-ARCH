@@ -1,0 +1,9 @@
+<img width="1280" height="719" alt="Capture d’écran 1" src="https://github.com/user-attachments/assets/54b83a75-52ac-4599-baa7-99e1f31bb1eb" />
+<img width="1280" height="719" alt="Capture d’écran 2" src="https://github.com/user-attachments/assets/84859284-0681-43b1-84e9-31e4c10a18ff" />
+<img width="946" height="604" alt="Capture d’écran 3" src="https://github.com/user-attachments/assets/653ff89f-0f92-4ab7-aa81-0c116f4d1115" />
+<img width="963" height="606" alt="Capture d’écran 4" src="https://github.com/user-attachments/assets/6ab3062e-dcda-4272-854c-b46e6ccebb86" />
+<img width="967" height="601" alt="Capture d’écran 5" src="https://github.com/user-attachments/assets/2d5b1245-185f-4a58-ab31-f07c27c8b5f8" />
+<img width="962" height="605" alt="Capture d’écran 6" src="https://github.com/user-attachments/assets/a1fe1f89-6be5-4d4c-ba6d-72fa50ae71f6" />
+<img width="954" height="594" alt="Capture d’écran 7" src="https://github.com/user-attachments/assets/3b9f488a-1235-40f7-b00b-b3df2224c374" />
+<img width="955" height="602" alt="Capture d’écran 8" src="https://github.com/user-attachments/assets/18e1dbe0-8f8e-4d20-8dbd-632996d92bb0" />
+<img width="962" height="601" alt="Capture d’écran 9" src="https://github.com/user-attachments/assets/3f6bedb0-aedb-45e0-810e-8ca1be98354f" />
